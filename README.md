@@ -49,36 +49,6 @@ Building scalable web applications and continuously improving problem-solving sk
 
 ---
 
-## 🚀 Featured Projects
-
-### 🎨 Virtual UI
-AI-powered platform for generating and previewing modern UI components.
-
-#### ✨ Features
-- AI-generated UI components
-- Live component preview
-- Dark / Light theme support
-- Export components in multiple formats
-
-#### 🛠 Tech Stack
-`React` `Node.js` `Tailwind CSS`
-
----
-
-### 🤖 PrepAI
-AI-powered mock interview platform designed to help users practice technical interviews.
-
-#### ✨ Features
-- AI-based mock interview experience
-- Interactive interview practice
-- Responsive and modern UI
-- Real-time interview flow
-
-#### 🛠 Tech Stack
-`React` `Node.js` `MongoDB`
-
----
-
 ## 📫 Contact
 
 - 📧 Email: niteshjha482002@gmail.com
