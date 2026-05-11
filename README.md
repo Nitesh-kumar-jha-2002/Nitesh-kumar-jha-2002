@@ -9,13 +9,8 @@ Building scalable web applications and continuously improving problem-solving sk
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/u/Nitesh-kumar-jha/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" />
-  </a>
-  
-  <a href="https://www.linkedin.com/in/nitesh-kumar-jha-b29929266/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
+<a href="https://leetcode.com/u/Nitesh-kumar-jha/">LeetCode</a> •
+<a href="https://www.linkedin.com/in/nitesh-kumar-jha-b29929266/">LinkedIn</a>
 </p>
 
 ---
@@ -23,9 +18,9 @@ Building scalable web applications and continuously improving problem-solving sk
 ## 🚀 About Me
 
 - 💻 Full Stack Developer focused on building modern and responsive web applications
-- 🌱 Currently learning **Backend Development** and system design concepts
-- 🧠 Strong interest in **DSA**, problem solving, and scalable application development
-- 🔥 Regularly solving coding problems on **LeetCode**
+- 🌱 Currently learning Backend Development and scalable application development
+- 🧠 Strong interest in DSA and problem solving
+- 🔥 Regularly solving coding problems on LeetCode
 - ⚡ Passionate about creating impactful developer-focused products
 
 ---
@@ -57,60 +52,39 @@ Building scalable web applications and continuously improving problem-solving sk
 ## 🚀 Featured Projects
 
 ### 🎨 Virtual UI
-> AI-powered platform for generating and previewing modern UI components.
+AI-powered platform for generating and previewing modern UI components.
 
-✨ Highlights
+#### ✨ Features
 - AI-generated UI components
 - Live component preview
 - Dark / Light theme support
 - Export components in multiple formats
 
-🛠 Tech Stack  
+#### 🛠 Tech Stack
 `React` `Node.js` `Tailwind CSS`
 
 ---
 
 ### 🤖 PrepAI
-> AI-powered mock interview platform designed to help users practice technical interviews.
+AI-powered mock interview platform designed to help users practice technical interviews.
 
-✨ Highlights
+#### ✨ Features
 - AI-based mock interview experience
 - Interactive interview practice
-- Clean and responsive interface
-- Real-time question flow
+- Responsive and modern UI
+- Real-time interview flow
 
-🛠 Tech Stack  
+#### 🛠 Tech Stack
 `React` `Node.js` `MongoDB`
 
 ---
 
-## 📈 Coding Profile
+## 📫 Contact
 
-<p>
-  🧩 <b>LeetCode:</b><br>
-  <a href="https://leetcode.com/u/Nitesh-kumar-jha/">
-    leetcode.com/u/Nitesh-kumar-jha
-  </a>
-</p>
-
----
-
-## 📫 Connect With Me
-
-<p>
-  💼 <b>LinkedIn:</b><br>
-  <a href="https://www.linkedin.com/in/nitesh-kumar-jha-b29929266/">
-    linkedin.com/in/nitesh-kumar-jha-b29929266
-  </a>
-</p>
-
-<p>
-  📧 <b>Email:</b><br>
-  niteshjha482002@gmail.com
-</p>
+- 📧 Email: niteshjha482002@gmail.com
 
 ---
 
 <p align="center">
-  ⭐ <i>Focused on learning, building, and growing as a developer every day.</i>
+⭐ Focused on learning, building, and growing as a developer every day.
 </p>
