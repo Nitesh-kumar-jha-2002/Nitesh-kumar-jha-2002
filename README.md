@@ -1,37 +1,54 @@
 <h1 align="center">Hi 👋, I'm Nitesh Kumar Jha</h1>
 
-<h3 align="center">🚀 Web Developer | 💻 DSA Enthusiast | 🎓 MCA Student at NIT Raipur</h3>
+<h3 align="center">
+🚀 Full Stack Web Developer | 💻 Problem Solver | 🎓 MCA @ NIT Raipur
+</h3>
 
 <p align="center">
-  Passionate about building modern web applications and solving challenging DSA problems.
+Building scalable web applications and continuously improving problem-solving skills through DSA and real-world projects.
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/Nitesh-kumar-jha/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" />
+  </a>
+  
+  <a href="https://www.linkedin.com/in/nitesh-kumar-jha-b29929266/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-- 🌱 Currently learning **Backend Development** and improving my **DSA**
-- 🧠 Exploring **Graphs, Recursion, and Dynamic Programming**
-- 💻 Love building **Full Stack Web Applications**
-- 🔥 Regularly solving problems on **LeetCode**
-- 🚀 Interested in **MERN Stack Development** and Open Source
+- 💻 Full Stack Developer focused on building modern and responsive web applications
+- 🌱 Currently learning **Backend Development** and system design concepts
+- 🧠 Strong interest in **DSA**, problem solving, and scalable application development
+- 🔥 Regularly solving coding problems on **LeetCode**
+- ⚡ Passionate about creating impactful developer-focused products
 
 ---
 
 ## 🛠 Tech Stack
 
 ### 💻 Languages
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=cpp,js" />
 </p>
 
-### 🌐 Web Development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,html,css,tailwind" />
+### 🌐 Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind" />
 </p>
 
-### 🧰 Tools & Platforms
-<p align="left">
+### ⚙️ Backend & Database
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+</p>
+
+### 🧰 Tools
+<p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 </p>
 
@@ -40,12 +57,12 @@
 ## 🚀 Featured Projects
 
 ### 🎨 Virtual UI
-> AI-powered UI component generator and live preview platform.
+> AI-powered platform for generating and previewing modern UI components.
 
-✨ Features
+✨ Highlights
 - AI-generated UI components
 - Live component preview
-- Dark / Light mode support
+- Dark / Light theme support
 - Export components in multiple formats
 
 🛠 Tech Stack  
@@ -53,13 +70,14 @@
 
 ---
 
-### 📚 PrepAI
-> A platform focused on DSA preparation and coding practice.
+### 🤖 PrepAI
+> AI-powered mock interview platform designed to help users practice technical interviews.
 
-✨ Features
-- DSA-focused learning experience
-- Clean and responsive UI
-- Easy-to-use interface
+✨ Highlights
+- AI-based mock interview experience
+- Interactive interview practice
+- Clean and responsive interface
+- Real-time question flow
 
 🛠 Tech Stack  
 `React` `Node.js` `MongoDB`
@@ -68,10 +86,10 @@
 
 ## 📈 Coding Profile
 
-<p align="left">
+<p>
   🧩 <b>LeetCode:</b><br>
   <a href="https://leetcode.com/u/Nitesh-kumar-jha/">
-    https://leetcode.com/u/Nitesh-kumar-jha/
+    leetcode.com/u/Nitesh-kumar-jha
   </a>
 </p>
 
@@ -79,14 +97,14 @@
 
 ## 📫 Connect With Me
 
-<p align="left">
+<p>
   💼 <b>LinkedIn:</b><br>
   <a href="https://www.linkedin.com/in/nitesh-kumar-jha-b29929266/">
-    https://www.linkedin.com/in/nitesh-kumar-jha-b29929266/
+    linkedin.com/in/nitesh-kumar-jha-b29929266
   </a>
 </p>
 
-<p align="left">
+<p>
   📧 <b>Email:</b><br>
   niteshjha482002@gmail.com
 </p>
@@ -94,5 +112,5 @@
 ---
 
 <p align="center">
-  ⭐ <i>Always learning, building, and improving every day.</i>
+  ⭐ <i>Focused on learning, building, and growing as a developer every day.</i>
 </p>
